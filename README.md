@@ -324,11 +324,11 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 📬 Contact
 
-**Nikhil Garg**
+**Naman Mangroliya**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nikhilgarg0-181717?logo=github)](https://github.com/Nikhilgarg0/retail-ai-intelligence)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nikhil--garg8982-0A66C2?logo=linkedin)](https://www.linkedin.com/in/Nikhil-garg8982)
-[![Email](https://img.shields.io/badge/Email-official.nikhilgarg%40gmail.com-D14836?logo=gmail)](mailto:official.nikhilgarg@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Naman252004-181717?logo=github)](https://github.com/Naman252004/retail-ai-intelligence)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-naman-mangroliya-0A66C2?logo=linkedin)](https://www.linkedin.com/in/naman-mangroliya)
+[![Email](https://img.shields.io/badge/Email-official.namanmangroliya78gmail.com-D14836?logo=gmail)](mailto:official.namanmangroliya78@gmail.com)
 
 ---
 
